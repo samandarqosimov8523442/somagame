@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://samandarqosimov8523442.github.io/somagame/sitemap.xml
