@@ -91,7 +91,7 @@ const I18N = {
       "v1.1 da 2223 satr tarjima qilingan: menyu, sozlamalar, chat, o'lim xabarlari, mavjudotlar. Blok va buyum nomlari keyingi versiyada. Tarjima qilinmagan satr inglizcha ko'rinadi — o'yin buzilmaydi.",
     "faq.3.q": "To'lov bormi?",
     "faq.3.a":
-      "v1.1 butunlay bepul va hozircha to'lov qabul qilinmaydi. Keyingi o'yinlar uchun narx rejasi 10 000 - 49 000 so'm, lekin ular hali navbatda.",
+      "v1.1 butunlay bepul. Keyingi o'yinlar narxi: Start 4 900, Standart 9 900, To'liq 14 900 so'm; 3 o'yin paketi 29 900, VIP 59 000 so'm/yil.",
     "faq.4.q": "Xato yoki g'alati tarjima topsam?",
     "faq.4.a":
       "Telegram botga o'sha satrni yozing. Har bir xabar ko'rib chiqiladi va keyingi versiyada tuzatiladi.",
@@ -129,8 +129,12 @@ const I18N = {
     "service.t3.f1": "2500 satrgacha · Qiyin",
     "service.t3.f2": "7 kun ichida",
     "service.t3.f3": "Prioritet qo'llab-quvvatlash",
+    "service.t4.tag": "VIP",
+    "service.t4.f1": "Yillik VIP · barcha o'yinlar",
+    "service.t4.f2": "Oylik: 9 900 so'm",
+    "service.t4.f3": "Bir umrlik: 119 000 so'm",
     "service.cta": "Buyurtma berish",
-    "service.note": "Buyurtma Telegram botda tasdiqlanadi. To'lov: karta o'tkazmasi. Narx satr soni va murakkablikka (oddiy/o'rta/qiyin) qarab aniqlanadi.",
+    "service.note": "Buyurtma Telegram botda tasdiqlanadi. To'lov: karta o'tkazmasi. 3 o'yin paketi: 29 900 so'm (−33%) · alohida 44 700 bo'lardi. Narx satr soni va murakkablikka (oddiy/o'rta/qiyin) qarab aniqlanadi.",
 
     "dl.eyebrow": "Bepul yuklab olish",
     "dl.title": "Minecraft'ni o'zbekcha o'ynang",
@@ -226,6 +230,9 @@ const I18N = {
     "genre.Jangovar": "Jangovar",
     "genre.RPG": "RPG",
     "genre.Qo'rqinchli": "Qo'rqinchli",
+    "genre.Mobil": "Mobil",
+    "genre.Sport": "Sport",
+    "genre.Strategiya": "Strategiya",
   },
 
   ru: {
@@ -317,7 +324,7 @@ const I18N = {
       "В v1.1 переведено 2223 строк: меню, настройки, чат, сообщения о смерти, существа. Названия блоков и предметов — в следующей версии. Непереведённые строки остаются на английском — игра не ломается.",
     "faq.3.q": "Есть ли оплата?",
     "faq.3.a":
-      "v1.1 полностью бесплатна, оплата пока не принимается. Плановая цена следующих игр — 10 000 - 49 000 сум, но они ещё в очереди.",
+      "v1.1 полностью бесплатна. Цены следующих игр: Старт 4 900, Стандарт 9 900, Полная 14 900 сум; пакет из 3 игр 29 900, VIP 59 000 сум/год.",
     "faq.4.q": "Нашёл ошибку или странный перевод?",
     "faq.4.a":
       "Напишите эту строку в Telegram-бот. Каждое сообщение проверяется и исправляется в следующей версии.",
@@ -355,8 +362,12 @@ const I18N = {
     "service.t3.f1": "До 2500 строк · сложный",
     "service.t3.f2": "За 7 дней",
     "service.t3.f3": "Приоритетная поддержка",
+    "service.t4.tag": "VIP",
+    "service.t4.f1": "Годовой VIP · все игры",
+    "service.t4.f2": "Месяц: 9 900 сум",
+    "service.t4.f3": "Навсегда: 119 000 сум",
     "service.cta": "Заказать",
-    "service.note": "Заказ подтверждается в Telegram-боте. Оплата: перевод на карту. Цена зависит от объёма и сложности (простой/средний/сложный).",
+    "service.note": "Заказ подтверждается в Telegram-боте. Оплата: перевод на карту. Пакет из 3 игр: 29 900 сум (−33%) · по отдельности 44 700. Цена зависит от объёма и сложности (простой/средний/сложный).",
 
     "dl.eyebrow": "Скачать бесплатно",
     "dl.title": "Играйте в Minecraft на узбекском",
@@ -452,6 +463,9 @@ const I18N = {
     "genre.Jangovar": "Экшен",
     "genre.RPG": "RPG",
     "genre.Qo'rqinchli": "Хоррор",
+    "genre.Mobil": "Мобильные",
+    "genre.Sport": "Спорт",
+    "genre.Strategiya": "Стратегия",
   },
 
   en: {
@@ -543,7 +557,7 @@ const I18N = {
       "v1.1 translates 2223 strings: menus, settings, chat, death messages, mobs. Block and item names come next. Untranslated strings stay in English — the game never breaks.",
     "faq.3.q": "Is there a payment?",
     "faq.3.a":
-      "v1.1 is completely free and no payments are accepted yet. The planned price for future games is 10,000 - 49,000 UZS, but they're still in the queue.",
+      "v1.1 is completely free. Prices for future games: Start 4,900, Standard 9,900, Full 14,900 UZS; 3-game bundle 29,900; VIP 59,000 UZS/year.",
     "faq.4.q": "I found a mistake or a weird translation.",
     "faq.4.a":
       "Send that line to the Telegram bot. Every message is reviewed and fixed in the next version.",
@@ -581,8 +595,12 @@ const I18N = {
     "service.t3.f1": "Up to 2500 strings · hard",
     "service.t3.f2": "Within 7 days",
     "service.t3.f3": "Priority support",
+    "service.t4.tag": "VIP",
+    "service.t4.f1": "Yearly VIP · all games",
+    "service.t4.f2": "Monthly: 9,900 UZS",
+    "service.t4.f3": "Lifetime: 119,000 UZS",
     "service.cta": "Order",
-    "service.note": "Orders are confirmed in the Telegram bot. Payment: card transfer. The price depends on volume and complexity (easy/medium/hard).",
+    "service.note": "Orders are confirmed in the Telegram bot. Payment: card transfer. 3-game bundle: 29,900 UZS (−33%) · 44,700 separately. The price depends on volume and complexity (easy/medium/hard).",
 
     "dl.eyebrow": "Free download",
     "dl.title": "Play Minecraft in Uzbek",
@@ -678,6 +696,9 @@ const I18N = {
     "genre.Jangovar": "Action",
     "genre.RPG": "RPG",
     "genre.Qo'rqinchli": "Horror",
+    "genre.Mobil": "Mobile",
+    "genre.Sport": "Sports",
+    "genre.Strategiya": "Strategy",
   },
 };
 
