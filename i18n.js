@@ -17,7 +17,7 @@ const I18N = {
 
     "hero.nowShowing": "Chiqarildi",
     "hero.titleAccent": "O'zbekcha",
-    "hero.badge": "v1.1 · 2223 satr",
+    "hero.badge": "v1.2 · 2223 satr",
     "hero.desc":
       "2223 satr interfeys, menyu, sozlamalar, chat, o'lim xabarlari va mavjudot nomlari — hammasi o'zbek tilida. Bepul, mod emas.",
     "hero.metaLines": "2223 satr",
@@ -38,7 +38,7 @@ const I18N = {
     "stats.games": "Tarjima qilingan satr",
     "stats.downloads": "Mod · ban xavfi yo'q",
     "stats.translators": "Daqiqada o'rnatish",
-    "stats.rating": "v1.1 narxi",
+    "stats.rating": "v1.2 narxi",
     "stats.free": "Bepul",
 
     "power.1.t": "Mod emas",
@@ -88,10 +88,10 @@ const I18N = {
       "Yo'q. Bu resurs paketi — o'yin fayllarini o'zgartirmaydi, onlayn o'yinda ham ishlaydi. Paketni o'chirsangiz, hammasi asl holatiga qaytadi.",
     "faq.2.q": "Nega hamma matn o'zbekcha emas?",
     "faq.2.a":
-      "v1.1 da 2223 satr tarjima qilingan: menyu, sozlamalar, chat, o'lim xabarlari, mavjudotlar. Blok va buyum nomlari keyingi versiyada. Tarjima qilinmagan satr inglizcha ko'rinadi — o'yin buzilmaydi.",
+      "v1.2 da 2223 satr tarjima qilingan: menyu, sozlamalar, chat, o'lim xabarlari, mavjudotlar. Blok va buyum nomlari keyingi versiyada. Tarjima qilinmagan satr inglizcha ko'rinadi — o'yin buzilmaydi.",
     "faq.3.q": "To'lov bormi?",
     "faq.3.a":
-      "v1.1 butunlay bepul. Keyingi o'yinlar narxi: Start 4 900, Standart 9 900, To'liq 14 900 so'm; 3 o'yin paketi 29 900, VIP 59 000 so'm/yil.",
+      "v1.2 butunlay bepul. Keyingi o'yinlar narxi: Start 4 900, Standart 9 900, To'liq 14 900 so'm; 3 o'yin paketi 29 900, VIP 59 000 so'm/yil.",
     "faq.4.q": "Xato yoki g'alati tarjima topsam?",
     "faq.4.a":
       "Telegram botga o'sha satrni yozing. Har bir xabar ko'rib chiqiladi va keyingi versiyada tuzatiladi.",
@@ -250,7 +250,7 @@ const I18N = {
 
     "hero.nowShowing": "Выпущено",
     "hero.titleAccent": "На узбекском",
-    "hero.badge": "v1.1 · 2223 строк",
+    "hero.badge": "v1.2 · 2223 строк",
     "hero.desc":
       "2223 строк: интерфейс, меню, настройки, чат, сообщения о смерти и названия существ — всё на узбекском. Бесплатно, без модов.",
     "hero.metaLines": "2223 строк",
@@ -271,7 +271,7 @@ const I18N = {
     "stats.games": "Переведённых строк",
     "stats.downloads": "Модов · риска бана нет",
     "stats.translators": "Минут на установку",
-    "stats.rating": "Цена v1.1",
+    "stats.rating": "Цена v1.2",
     "stats.free": "Бесплатно",
 
     "power.1.t": "Без модов",
@@ -321,10 +321,10 @@ const I18N = {
       "Нет. Это набор ресурсов — файлы игры не меняются, работает и в мультиплеере. Если удалить пакет, всё вернётся в исходное состояние.",
     "faq.2.q": "Почему не весь текст на узбекском?",
     "faq.2.a":
-      "В v1.1 переведено 2223 строк: меню, настройки, чат, сообщения о смерти, существа. Названия блоков и предметов — в следующей версии. Непереведённые строки остаются на английском — игра не ломается.",
+      "В v1.2 переведено 2223 строк: меню, настройки, чат, сообщения о смерти, существа. Названия блоков и предметов — в следующей версии. Непереведённые строки остаются на английском — игра не ломается.",
     "faq.3.q": "Есть ли оплата?",
     "faq.3.a":
-      "v1.1 полностью бесплатна. Цены следующих игр: Старт 4 900, Стандарт 9 900, Полная 14 900 сум; пакет из 3 игр 29 900, VIP 59 000 сум/год.",
+      "v1.2 полностью бесплатна. Цены следующих игр: Старт 4 900, Стандарт 9 900, Полная 14 900 сум; пакет из 3 игр 29 900, VIP 59 000 сум/год.",
     "faq.4.q": "Нашёл ошибку или странный перевод?",
     "faq.4.a":
       "Напишите эту строку в Telegram-бот. Каждое сообщение проверяется и исправляется в следующей версии.",
@@ -483,7 +483,7 @@ const I18N = {
 
     "hero.nowShowing": "Released",
     "hero.titleAccent": "Uzbek",
-    "hero.badge": "v1.1 · 2223 strings",
+    "hero.badge": "v1.2 · 2223 strings",
     "hero.desc":
       "2223 strings: interface, menus, settings, chat, death messages and mob names — all in Uzbek. Free, no mods.",
     "hero.metaLines": "2223 strings",
@@ -504,7 +504,7 @@ const I18N = {
     "stats.games": "Strings translated",
     "stats.downloads": "Mods · no ban risk",
     "stats.translators": "Minutes to install",
-    "stats.rating": "v1.1 price",
+    "stats.rating": "v1.2 price",
     "stats.free": "Free",
 
     "power.1.t": "No mods",
@@ -554,10 +554,10 @@ const I18N = {
       "No. It's a resource pack — game files aren't changed, and it works in multiplayer too. Remove the pack and everything returns to default.",
     "faq.2.q": "Why isn't all the text in Uzbek?",
     "faq.2.a":
-      "v1.1 translates 2223 strings: menus, settings, chat, death messages, mobs. Block and item names come next. Untranslated strings stay in English — the game never breaks.",
+      "v1.2 translates 2223 strings: menus, settings, chat, death messages, mobs. Block and item names come next. Untranslated strings stay in English — the game never breaks.",
     "faq.3.q": "Is there a payment?",
     "faq.3.a":
-      "v1.1 is completely free. Prices for future games: Start 4,900, Standard 9,900, Full 14,900 UZS; 3-game bundle 29,900; VIP 59,000 UZS/year.",
+      "v1.2 is completely free. Prices for future games: Start 4,900, Standard 9,900, Full 14,900 UZS; 3-game bundle 29,900; VIP 59,000 UZS/year.",
     "faq.4.q": "I found a mistake or a weird translation.",
     "faq.4.a":
       "Send that line to the Telegram bot. Every message is reviewed and fixed in the next version.",
