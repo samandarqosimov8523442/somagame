@@ -1,0 +1,85 @@
+﻿SOMAGAME — MINECRAFT O'ZBEKCHA TIL PAKETI v1.1
+================================================
+
+NIMA BU?
+Bu resurs paketi Minecraft Java Edition interfeysini o'zbek tiliga
+o'giradi: menyu, sozlamalar, chat, ko'p o'yinchi, boshqaruv
+klavishlari, o'lim xabarlari va mavjudot nomlari — jami 2223 satr.
+
+Muhim: bu mod emas, o'yin fayllarini o'zgartirmaydi. Paketni
+o'chirsangiz, o'yin asl holatiga qaytadi. Ban xavfi yo'q.
+
+
+O'RNATISH — 3 QADAM (qo'lda)
+-----------------------------
+1. SomaGame-Uzbek-v1.1.zip faylini yuklab oling (ochmang!).
+
+2. Quyidagi papkani oching:
+   Windows: Win+R -> %appdata%\.minecraft\resourcepacks
+   (papka yo'q bo'lsa, o'zingiz yarating)
+
+3. ZIP faylni shu papkaga tashlang.
+
+4. Minecraft'ni oching:
+   Options -> Resource Packs -> SomaGame-Uzbek ni tanlang -> Done
+   Options -> Language -> O'zbekcha (O'zbekiston)
+
+
+O'RNATISH — AVTOMATIK
+----------------------
+O'rnatish.bat faylini ishga tushiring. U paketni kerakli papkaga
+o'zi nusxalaydi va papkani ochadi.
+
+Agar Windows "himoyalangan fayl" deb ogohlantirsa: "More info"
+-> "Run anyway". Bu fayl faqat bitta nusxalash amalini bajaradi.
+
+
+MOS VERSIYALAR
+--------------
+Minecraft Java Edition 1.20.1 va undan yangi versiyalar.
+(Paket 1.20–1.21.8 oralig'ida sinovdan o'tkazilgan formatni
+qo'llab-quvvatlaydi.)
+
+
+BEDROCK (telefon / Windows 10-11) UCHUN
+----------------------------------------
+SomaGame-Uzbek-Bedrock-v1.1.mcpack faylini yuklab oling va ustiga
+bosing (yoki Minecraft bilan "Ochish" ni tanlang) — o'yin paketni
+o'zi o'rnatadi.
+
+Keyin: Settings -> Global Resources -> SomaGame Uzbek ni faollashtiring,
+Settings -> Language -> O'zbekcha (O'zbekiston) ni tanlang.
+
+Eslatma: Bedrock versiyasi tajriba bosqichida (396 satr) va
+sinovdan o'tkazilmagan bo'lishi mumkin. Muammo bo'lsa, botga yozing.
+
+
+NIMA TARJIMA QILINGAN
+---------------------
+[+] Menyu, pauza, dunyo yaratish ekranlari
+[+] Barcha sozlamalar (video, ovoz, sichqoncha, qulaylik)
+[+] Klavish birikmalari (130 ta)
+[+] Chat, ko'p o'yinchi, serverlar ro'yxati
+[+] O'lim xabarlari (101 ta)
+[+] Mavjudot va qishloq aholisi nomlari (204 ta)
+[+] Konteynerlar, buyum guruhlari, resurs paketlari
+[+] Blok, buyum, sehr va effekt nomlari (1046 ta yangi)
+
+[-] Qolgan blok/buyum nomlari (1514 ta) - keyingi versiyada
+[-] Yutuqlar nomlari (keyingi versiyada)
+
+Tarjima qilinmagan satrlar ingliz tilida ko'rinadi — bu o'yinni
+buzmaydi, Minecraft avtomatik ravishda asl matnga qaytadi.
+
+
+XATOLIK TOPDINGIZMI?
+--------------------
+Telegram: @somagame_uz_bot
+Xato satrni va qanday ko'rinishi kerakligini yozing.
+
+
+LITSENZIYA
+----------
+Tarjima matni: SomaGame jamoasi.
+Minecraft — Mojang Studios / Microsoft savdo belgisi.
+Bu norasmiy tarjima; Mojang bilan bog'liq emas.
